@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:21:46Z",
+ "updated": "2026-12-04T22:16:17Z",
  "picks": [
   {
    "id": "tv-rivals",
@@ -1064,6 +1064,12 @@
   "e563bc3d-1404-4539-b7d3-d3d936bd894c": {
    "status": "done",
    "title": "Dig and What's Making Us Happy",
+   "picks": 0,
+   "version": 2
+  },
+  "f0ba68e6-0038-4ed4-8422-3b8e4f17c2e4": {
+   "status": "done",
+   "title": "Behemoth! and What’s Making Us Happy",
    "picks": 0,
    "version": 2
   }
