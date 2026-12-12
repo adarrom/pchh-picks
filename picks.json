@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-08T03:55:21Z",
+ "updated": "2026-12-12T07:21:03Z",
  "picks": [
+  {
+   "id": "tv-p-valley",
+   "title": "P-Valley",
+   "kind": "tv",
+   "year": 2020,
+   "host": "Hadadi",
+   "description": "She sees its return as a sharp, visually striking look at labor, sex work, and money in America, with an exceptional cast.",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621545.jpg",
+   "episode": "The Murder of JonBenét Ramsey and What’s Making Us Happy",
+   "episode_date": "2026-12-11",
+   "episode_url": "https://www.npr.org/2026/12/11/nx-s1-6071617/the-murder-of-jonbenet-ramsey-scolds-you-for-watching-it",
+   "imdb": "tt9340526",
+   "google_id": "/g/11h4_sckd6",
+   "id_checked": "2026-12-12",
+   "id_version": 2
+  },
+  {
+   "id": "movie-miroirs-no-3",
+   "title": "Miroirs No. 3",
+   "kind": "movie",
+   "year": 2025,
+   "host": "Harris",
+   "description": "She was moved by this eerie, Hitchcockian family drama from Christian Petzold and praised its performances.",
+   "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/5/1/9/7/1065197-mirrors-no-3-0-600-0-900-crop.jpg?v=30ef3cac4b",
+   "episode": "The Murder of JonBenét Ramsey and What’s Making Us Happy",
+   "episode_date": "2026-12-11",
+   "episode_url": "https://www.npr.org/2026/12/11/nx-s1-6071617/the-murder-of-jonbenet-ramsey-scolds-you-for-watching-it",
+   "imdb": "tt32247943",
+   "google_id": "/g/11wtr_h2wc",
+   "id_checked": "2026-12-12",
+   "id_version": 2
+  },
+  {
+   "id": "movie-afire",
+   "title": "Afire",
+   "kind": "movie",
+   "year": 2023,
+   "host": "Harris",
+   "description": "She highly recommends this earlier Petzold film starring Paula Beer.",
+   "image": "https://a.ltrbxd.com/resized/film-poster/8/1/0/3/5/7/810357-afire-0-600-0-900-crop.jpg?v=f15a60a6dd",
+   "episode": "The Murder of JonBenét Ramsey and What’s Making Us Happy",
+   "episode_date": "2026-12-11",
+   "episode_url": "https://www.npr.org/2026/12/11/nx-s1-6071617/the-murder-of-jonbenet-ramsey-scolds-you-for-watching-it",
+   "imdb": "tt26440619",
+   "google_id": "/g/11t2xww633",
+   "id_checked": "2026-12-12",
+   "id_version": 2
+  },
   {
    "id": "tv-rivals",
    "title": "Rivals",
@@ -14,7 +62,7 @@
    "episode_url": "https://www.npr.org/2026/11/20/nx-s1-6047363/the-latest-hunger-games-prequel-gives-us-the-haymitch-backstory",
    "imdb": "tt21906238",
    "google_id": "",
-   "id_checked": "2026-12-05",
+   "id_checked": "2026-12-12",
    "id_version": 2
   },
   {
@@ -62,7 +110,7 @@
    "episode_url": "https://www.npr.org/2026/10/30/nx-s1-6019428/war-is-a-little-trashy-and-very-delicious",
    "imdb": "tt39162810",
    "google_id": "",
-   "id_checked": "2026-12-05",
+   "id_checked": "2026-12-12",
    "id_version": 2
   },
   {
@@ -1071,6 +1119,12 @@
    "status": "done",
    "title": "Behemoth! and What’s Making Us Happy",
    "picks": 0,
+   "version": 2
+  },
+  "99ad09bc-1d15-4125-a49a-44137eb13740": {
+   "status": "done",
+   "title": "The Murder of JonBenét Ramsey and What’s Making Us Happy",
+   "picks": 3,
    "version": 2
   }
  }
