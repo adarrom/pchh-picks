@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-22T20:38:50Z",
+ "updated": "2026-12-24T20:25:13Z",
  "picks": [
+  {
+   "id": "movie-the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "kind": "movie",
+   "year": 2001,
+   "host": "Weldon",
+   "description": "He recommends a holiday-season marathon of the extended editions of all three films, complete with a full Hobbit meal schedule.",
+   "image": "https://a.ltrbxd.com/resized/sm/upload/3t/vq/0u/m6/1tX9ZlgVvWjAQhMs1vAfsYpi7VK-0-600-0-900-crop.jpg?v=30bbb824e1",
+   "episode": "The Debut and What’s Making Us Happy",
+   "episode_date": "2026-12-23",
+   "episode_url": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
+   "imdb": "tt0120737",
+   "google_id": "/m/017gl1",
+   "id_checked": "2026-12-24",
+   "id_version": 2
+  },
+  {
+   "id": "movie-the-lord-of-the-rings-the-two-towers",
+   "title": "The Lord of the Rings: The Two Towers",
+   "kind": "movie",
+   "year": 2002,
+   "host": "Weldon",
+   "description": "It is part of the all-day extended-edition trilogy marathon he suggests doing over the holidays.",
+   "image": "https://a.ltrbxd.com/resized/film-poster/5/1/9/2/9/51929-the-lord-of-the-rings-the-two-towers-0-600-0-900-crop.jpg?v=9ef6c09783",
+   "episode": "The Debut and What’s Making Us Happy",
+   "episode_date": "2026-12-23",
+   "episode_url": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
+   "imdb": "tt0167261",
+   "google_id": "/m/017gm7",
+   "id_checked": "2026-12-24",
+   "id_version": 2
+  },
+  {
+   "id": "movie-the-lord-of-the-rings-the-return-of-the-king",
+   "title": "The Lord of the Rings: The Return of the King",
+   "kind": "movie",
+   "year": 2003,
+   "host": "Weldon",
+   "description": "It caps off the extended-edition marathon he urges listeners to try as a seasonal tradition.",
+   "image": "https://a.ltrbxd.com/resized/sm/upload/zs/nt/u4/uz/xieWkPAgQrrk5wOyncayPd65hrp-0-600-0-900-crop.jpg?v=4c89d05285",
+   "episode": "The Debut and What’s Making Us Happy",
+   "episode_date": "2026-12-23",
+   "episode_url": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
+   "imdb": "tt0167260",
+   "google_id": "/m/017jd9",
+   "id_checked": "2026-12-24",
+   "id_version": 2
+  },
+  {
+   "id": "tv-baywatch",
+   "title": "Baywatch",
+   "kind": "tv",
+   "year": 1989,
+   "host": "Harris",
+   "description": "She finds the original first season hilariously bonkers, full of wild plots and fun before-they-were-famous cameos.",
+   "image": "https://static.tvmaze.com/uploads/images/medium_portrait/206/515174.jpg",
+   "episode": "The Debut and What’s Making Us Happy",
+   "episode_date": "2026-12-23",
+   "episode_url": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
+   "imdb": "tt0096542",
+   "google_id": "/m/01plyx",
+   "id_checked": "2026-12-24",
+   "id_version": 2
+  },
+  {
+   "id": "movie-clashing-through-the-snow",
+   "title": "Clashing Through the Snow",
+   "kind": "movie",
+   "year": 2025,
+   "host": "Holmes",
+   "description": "She found this holiday rom-com about rival publishing editors on a road trip well executed and satisfyingly cozy.",
+   "image": "https://a.ltrbxd.com/resized/film-poster/1/4/8/1/7/5/5/1481755-clashing-through-the-snow-0-600-0-900-crop.jpg?v=11a8192596",
+   "episode": "The Debut and What’s Making Us Happy",
+   "episode_date": "2026-12-23",
+   "episode_url": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
+   "imdb": "tt39316936",
+   "google_id": "",
+   "id_checked": "2026-12-24",
+   "id_version": 2
+  },
   {
    "id": "tv-gary-gulman-grandiloquent",
    "title": "Gary Gulman: Grandiloquent",
@@ -1147,6 +1227,12 @@
    "status": "done",
    "title": "Avengers: Doomsday and What’s Making Us Happy",
    "picks": 1,
+   "version": 2
+  },
+  "5f97283b-9b2f-4e72-b4e6-a3463cb769a5": {
+   "status": "done",
+   "title": "The Debut and What’s Making Us Happy",
+   "picks": 5,
    "version": 2
   }
  }
